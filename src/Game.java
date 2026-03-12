@@ -33,6 +33,8 @@ public class Game {
             System.out.println("Player " + playerNumber + " choose character:");
             System.out.println("1 - Warrior");
             System.out.println("2 - Mage");
+            System.out.println("3 - Archer");
+            System.out.println("4 - Assassin");
             System.out.print("Selection: ");
             String input = scanner.nextLine().trim();
 
@@ -40,6 +42,10 @@ public class Game {
                 return new Warrior();
             } else if ("2".equals(input)) {
                 return new Mage();
+            } else if ("3".equals(input)) {
+                return new Archer();
+            } else if ("4".equals(input)) {
+                return new Assassin();
             }
 
             System.out.println("Invalid choice. Try again.");
