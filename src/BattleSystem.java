@@ -11,6 +11,9 @@ public class BattleSystem {
                 break;
             }
             performAttack(player2, player1);
+
+            player1.getCharacter().recoverStamina();
+            player2.getCharacter().recoverStamina();
             round++;
         }
 
