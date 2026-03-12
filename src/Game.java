@@ -22,6 +22,8 @@ public class Game {
         Player player1 = new Player(p1Name, p1Character);
         Player player2 = new Player(p2Name, p2Character);
 
+        System.out.println("PowerUps can trigger: Critical Strike, Heal, Shield.");
+
         BattleSystem battleSystem = new BattleSystem();
         battleSystem.startBattle(player1, player2);
 
